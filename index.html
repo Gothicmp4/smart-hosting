@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart-хостинг для Geek Point — Аналіз та вибір</title>
+    <meta name="description" content="Порівняння 6 хостинг-провайдерів для комерційного сайту магазину гік-культури Geek Point (м. Васильків): ціни за рік, інфраструктура, підтримка та вибір.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <span class="badge">Проєктне завдання · Geek Point · м. Васильків</span>
+            <h1>Smart-хостинг для мого бізнесу</h1>
+            <p class="subtitle">
+                Раціональний вибір хостинг-провайдера для запуску комерційного сайту магазину гік-культури
+                <strong>Geek Point</strong> (аніме-фігурки, манґа, настільні ігри та мерч).
+            </p>
+            <nav class="nav-pills" aria-label="Розділи дослідження">
+                <a href="#context">Ідея</a>
+                <a href="#market">Порівняння</a>
+                <a href="#reputation">Відгуки</a>
+                <a href="#tech">Технічна база</a>
+                <a href="#finance">Ціна і діаграма</a>
+                <a href="#support">Підтримка</a>
+                <a href="#verdict">Висновок</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- 1. Бізнес-контекст -->
+        <section id="context" class="card">
+            <h2>1. Бізнес-контекст</h2>
+            <div class="grid-3">
+                <div class="mini-box">
+                    <h3>Проєкт</h3>
+                    <p><strong>Geek Point</strong> — магазин гік-культури у м. Васильків із каталогом товарів, сторінкою замовлення боксів (<code>order.html</code>) та міні-грою.</p>
+                </div>
+                <div class="mini-box">
+                    <h3>Формат сайту</h3>
+                    <p>На старті — статичний багатосторінковий сайт (HTML/CSS/JS). Надалі — підключення серверних форм, бази даних товарів та CMS.</p>
+                </div>
+                <div class="mini-box">
+                    <h3>Головні критерії</h3>
+                    <p>Швидкість в Україні, безкоштовний SSL, автобекапи, зрозуміла ціна продовження та підтримка українською мовою 24/7.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Порівняння ринку -->
+        <section id="market" class="card">
+            <h2>2. Аналіз ринку (6 провайдерів)</h2>
+            <p>Порівняно 3 українських (<strong>Hostpro, Ukraine.com.ua, CityHost</strong>) та 3 міжнародних провайдери (<strong>SiteGround, Bluehost, Cloudflare Pages</strong>). Усі пропонують різні типи послуг: віртуальний, хмарний хостинг, VPS та виділені сервери (Cloudflare Pages — спеціалізований хмарний хостинг для статики).</p>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Провайдер</th>
+                            <th>Тип послуги (база)</th>
+                            <th>Ціна / міс.</th>
+                            <th>Пам'ять</th>
+                            <th>Сайти</th>
+                            <th>SSL і бекапи</th>
+                            <th>Uptime</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>CityHost</strong></td>
+                            <td>Віртуальний NVMe / SSD</td>
+                            <td>від 140–195 грн</td>
+                            <td>10 ГБ NVMe</td>
+                            <td>Кілька</td>
+                            <td>SSL, бекапи</td>
+                            <td>99,9%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hostpro</strong></td>
+                            <td>Віртуальний NVMe / Cloud</td>
+                            <td>~140–175 грн</td>
+                            <td>10–30 ГБ NVMe</td>
+                            <td>1–20</td>
+                            <td>SSL, щоденні</td>
+                            <td>99,9%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ukraine.com.ua</strong></td>
+                            <td>Віртуальний / Хмарний</td>
+                            <td>~170–220 грн</td>
+                            <td>5–10 ГБ NVMe</td>
+                            <td>1+</td>
+                            <td>SSL, автобекапи</td>
+                            <td>99,9%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>SiteGround</strong></td>
+                            <td>Віртуальний (StartUp)</td>
+                            <td>$2,99 (далі $17,99)</td>
+                            <td>10 ГБ SSD</td>
+                            <td>1</td>
+                            <td>SSL, CDN, щоденні</td>
+                            <td>99,9%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bluehost</strong></td>
+                            <td>Віртуальний (Starter)</td>
+                            <td>$3,99 (далі $9,99)</td>
+                            <td>10 ГБ NVMe</td>
+                            <td>10</td>
+                            <td>SSL, тижневі</td>
+                            <td>99,99%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cloudflare Pages</strong></td>
+                            <td>Статичний / CDN</td>
+                            <td>$0 (Free)</td>
+                            <td>Безліміт статики</td>
+                            <td>До 100</td>
+                            <td>SSL, DDoS, WAF</td>
+                            <td>~99,99%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3. Репутація -->
+        <section id="reputation" class="card">
+            <h2>3. Оцінка репутації та відгуки</h2>
+            <div class="grid-3">
+                <article class="mini-box">
+                    <h3>Hostpro</h3>
+                    <p><strong>Плюс:</strong> хвалять за швидку україномовну підтримку й перенесення сайтів.<br><strong>Мінус:</strong> вища ціна на старших тарифах.</p>
+                    <span class="tag">Для бізнесу і новачків</span>
+                </article>
+                <article class="mini-box">
+                    <h3>CityHost</h3>
+                    <p><strong>Плюс:</strong> гнучкий вибір локацій (Україна, ЄС) і адекватна ціна.<br><strong>Мінус:</strong> жорсткі ліміти CPU на базовому тарифі.</p>
+                    <span class="tag">Для старту і малого бізнесу</span>
+                </article>
+                <article class="mini-box">
+                    <h3>Ukraine.com.ua</h3>
+                    <p><strong>Плюс:</strong> стабільна робота та власна панель.<br><strong>Мінус:</strong> регулярне підвищення цін (+20% у 2026 р.).</p>
+                    <span class="tag">Для досвідчених</span>
+                </article>
+                <article class="mini-box">
+                    <h3>SiteGround</h3>
+                    <p><strong>Плюс:</strong> топ-відгуки на Trustpilot (4,9/5) і швидкість.<br><strong>Мінус:</strong> дуже дороге продовження після 1-го року.</p>
+                    <span class="tag">Для масштабних проєктів</span>
+                </article>
+                <article class="mini-box">
+                    <h3>Bluehost</h3>
+                    <p><strong>Плюс:</strong> простий старт під WordPress.<br><strong>Мінус:</strong> середні відгуки (3,4/5), нав'язування платних послуг.</p>
+                    <span class="tag">Не найкращий вибір</span>
+                </article>
+                <article class="mini-box">
+                    <h3>Cloudflare Pages</h3>
+                    <p><strong>Плюс:</strong> обожнюють розробники за швидкість і безпеку.<br><strong>Мінус:</strong> немає класичного PHP/MySQL.</p>
+                    <span class="tag">Ідеально для статики</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. Технічна інфраструктура -->
+        <section id="tech" class="card">
+            <h2>4. Технічна інфраструктура</h2>
+            <ul class="tech-list">
+                <li><strong>Дата-центри:</strong> Hostpro, CityHost та Ukraine.com.ua використовують локації в Україні та ЄС; SiteGround — хмара Google Cloud (11 локацій); Cloudflare Pages — власна глобальна мережа (300+ точок присутності).</li>
+                <li><strong>Технології:</strong> усі класичні провайдери підтримують <strong>SSD/NVMe, PHP, MySQL</strong> та кешування. CityHost і Hostpro додатково дають підтримку <strong>Node.js</strong>, що зручно для майбутніх вебзастосунків.</li>
+                <li><strong>Безпека і CMS:</strong> автооновлення WordPress, базовий захист від DDoS та безкоштовний SSL є у всіх. Найсильніший DDoS-захист і CDN — у <strong>Cloudflare</strong>.</li>
+            </ul>
+        </section>
+
+        <!-- 5. Фінанси + діаграма -->
+        <section id="finance" class="card">
+            <h2>5. Фінансова оцінка за 1 рік та діаграма «ціна / якість»</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Провайдер</th>
+                            <th>1-й рік (з доменом)</th>
+                            <th>Приховані витрати / 2-й рік</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Cloudflare Pages</strong></td>
+                            <td><strong>~500 грн</strong> (лише домен)</td>
+                            <td>Безкоштовно для статики</td>
+                        </tr>
+                        <tr>
+                            <td><strong>CityHost (SSD Start)</strong></td>
+                            <td><strong>~1 684 грн</strong> (домен у подарунок)</td>
+                            <td>Подовження без знижок; доплата за CPU</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hostpro (NVMe)</strong></td>
+                            <td><strong>~2 350–2 750 грн</strong></td>
+                            <td>Подовження без промокоду на ~20% дорожче</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ukraine.com.ua</strong></td>
+                            <td><strong>~2 700–3 100 грн</strong></td>
+                            <td>Підвищення тарифів (+20% у 2026 р.)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>SiteGround (StartUp)</strong></td>
+                            <td><strong>~1 507 грн</strong> ($35,88)</td>
+                            <td><strong>Стрибок:</strong> 2-й рік ≈ <strong>9 070 грн</strong> ($216/рік)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bluehost (Starter)</strong></td>
+                            <td><strong>~2 010 грн</strong> (при оплаті за 36 міс.)</td>
+                            <td>Платна міграція, Pro Email, $9,99/міс далі</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Рейтинг «ціна / якість» (із 10 балів)</h3>
+            <div class="chart">
+                <div class="bar-row">
+                    <span class="bar-label">Cloudflare Pages</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 90%;">9.0 / 10</div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">Hostpro</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 87%;">8.7 / 10</div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">CityHost</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 84%;">8.4 / 10</div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">Ukraine.com.ua</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 80%;">8.0 / 10</div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">SiteGround (1-й рік)</span>
+                    <div class="bar-track"><div class="bar-fill warn" style="width: 78%;">7.8 / 10</div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">Bluehost</span>
+                    <div class="bar-track"><div class="bar-fill low" style="width: 62%;">6.2 / 10</div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Підтримка -->
+        <section id="support" class="card">
+            <h2>6. Аналіз технічної підтримки</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Провайдер</th>
+                            <th>Мови та канали</th>
+                            <th>Швидкість відповіді</th>
+                            <th>Оцінка корисності</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Hostpro</strong></td>
+                            <td>Українська / EN · чат, тікети, тел., Telegram</td>
+                            <td>2–5 хв (чат)</td>
+                            <td>Відмінно — допомагають із SSL і перенесенням</td>
+                        </tr>
+                        <tr>
+                            <td><strong>CityHost</strong></td>
+                            <td>Українська / EN · тікети, email, тел. 24/7</td>
+                            <td>10–30 хв (тікет)</td>
+                            <td>Добре — чіткі й зрозумілі відповіді</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ukraine.com.ua</strong></td>
+                            <td>Українська / EN · чат, тікети, email</td>
+                            <td>15–40 хв</td>
+                            <td>Добре — фахові технічні рішення</td>
+                        </tr>
+                        <tr>
+                            <td><strong>SiteGround</strong></td>
+                            <td>Лише EN · чат 24/7, тікети, тел.</td>
+                            <td>1–3 хв (чат)</td>
+                            <td>Відмінно, але без української</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bluehost</strong></td>
+                            <td>Лише EN · чат 24/7</td>
+                            <td>5–15 хв</td>
+                            <td>Середньо — багато шаблонних відповідей</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cloudflare</strong></td>
+                            <td>EN · документація, форум (Free)</td>
+                            <td>Без живого чату на Free</td>
+                            <td>Специфічно — треба розбиратися самому</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 7. Висновок -->
+        <section id="verdict" class="card verdict-box">
+            <h2>7. Фінальний вибір для «Geek Point»</h2>
+            <div class="grid-2">
+                <div class="choice-card">
+                    <span class="badge-small">Етап 1 · Старт (статика)</span>
+                    <h3>Cloudflare Pages</h3>
+                    <p><strong>0 грн/рік</strong>, миттєвий глобальний CDN, автоматичний SSL та максимальний захист від DDoS для поточного HTML/CSS/JS-прототипу.</p>
+                </div>
+                <div class="choice-card highlight">
+                    <span class="badge-small">Етап 2 · Повний запуск (PHP / БД)</span>
+                    <h3>CityHost або Hostpro</h3>
+                    <p><strong>CityHost (~1 684 грн/рік)</strong> — найкращий бюджетний старт із доменом у подарунок та NVMe. <strong>Hostpro</strong> — якщо потрібна найшвидша підтримка в чаті та Telegram українською.</p>
+                </div>
+            </div>
+            <p class="verdict-note">
+                Закордонні <strong>SiteGround</strong> та <strong>Bluehost</strong> програють для локального бізнесу у Василькові через відсутність української підтримки та різке подорожчання на 2-й рік.
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Проєктне завдання «Smart-хостинг» · Geek Point · Яременко Вадим, гр. 11.6</p>
+    </footer>
+</body>
+</html>
